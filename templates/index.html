@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080910">
+  <meta name="description" content="Explore Mahgoub's work, skills, and personal AI assistant.">
+  <title>Mahgoub — Personal AI Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">M.</span><span>MAHGOUB<span class="brand-dot">.</span></span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#assistant">AI Assistant</a>
+    </nav>
+    <a class="top-cta" href="#assistant">Talk to my AI <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-pulse"></span> SOFTWARE ENGINEERING STUDENT <span class="eyebrow-line"></span></div>
+        <h1>Building ideas<br>into <span class="gradient-text">real things.</span></h1>
+        <p class="hero-sub">I'm Mahgoub — a software engineering student exploring automation, Python, and AI-powered experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#assistant"><span class="tiny-spark">✳</span> Meet my AI</a>
+        </div>
+        <div class="hero-meta"><span>BASED IN RWANDA</span><span class="meta-divider"></span><span>OPEN TO LEARNING & OPPORTUNITIES</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card">
+          <div class="core-top"><span class="core-label">PERSONAL PROFILE</span><span class="live-dot"></span></div>
+          <div class="avatar-monogram">M<span>.</span></div>
+          <div class="core-name">Mahgoub</div>
+          <div class="core-role">Software Engineering · AI & Automation</div>
+          <div class="core-tags"><span>Python</span><span>n8n</span><span>AI</span></div>
+          <div class="core-bottom"><span>CURIOUS BY DESIGN</span><span>✳</span></div>
+        </div>
+        <div class="float-chip chip-one"><span class="chip-icon purple">⌘</span><span><b>Automation</b><small>Connecting workflows</small></span></div>
+        <div class="float-chip chip-two"><span class="chip-icon cyan">✳</span><span><b>AI Explorer</b><small>Building with intelligence</small></span></div>
+        <div class="hero-glow"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap intro-section" id="about">
+      <div class="section-kicker reveal">01 / A LITTLE ABOUT ME</div>
+      <div class="intro-grid">
+        <h2 class="reveal">Curiosity is where<br><span class="muted-text">everything starts.</span></h2>
+        <div class="intro-text reveal">
+          <p>I'm a final-year Software Engineering student interested in turning technology into useful, practical experiences. I enjoy exploring how software, automation, and AI can work together to solve real problems.</p>
+          <p>This space is a snapshot of what I'm learning, what I'm building, and where I'm heading.</p>
+          <a class="text-link" href="#assistant">Want to know more? Ask my AI <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading reveal"><div><div class="section-kicker">02 / MY TOOLKIT</div><h2>Things I'm <span class="gradient-text">working with.</span></h2></div><p>A growing toolkit — built through learning, experimenting, and making.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><div class="skill-icon purple-bg">Py</div><h3>Python</h3><p>Programming fundamentals, scripting, and backend exploration.</p><span class="skill-tag">DEVELOPMENT</span></article>
+        <article class="skill-card reveal"><div class="skill-icon green-bg">n8n</div><h3>Workflow Automation</h3><p>Connecting APIs, automating tasks, and building AI-powered workflows.</p><span class="skill-tag">AUTOMATION</span></article>
+        <article class="skill-card reveal"><div class="skill-icon cyan-bg">AI</div><h3>AI Integration</h3><p>Exploring AI APIs and practical ways to add intelligence to applications.</p><span class="skill-tag">ARTIFICIAL INTELLIGENCE</span></article>
+        <article class="skill-card reveal"><div class="skill-icon orange-bg">◎</div><h3>Computer Vision</h3><p>Learning with OpenCV and MediaPipe through an academic project.</p><span class="skill-tag">EXPLORATION</span></article>
+      </div>
+      <p class="note-text">Skill descriptions are intentionally written as learning areas, not claims of professional-level expertise.</p>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-heading reveal"><div><div class="section-kicker">03 / SELECTED WORK</div><h2>Ideas becoming <span class="gradient-text">projects.</span></h2></div><p>A few things I'm exploring and building along the way.</p></div>
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-visual lecture-visual"><div class="visual-window"><div class="window-bar"><i></i><i></i><i></i><span>LECTURE INSIGHTS</span></div><div class="visual-content"><div class="visual-side"></div><div class="visual-main"><div class="visual-line wide"></div><div class="visual-line"></div><div class="visual-stat-row"><b>60%</b><b>LIVE</b></div><div class="visual-bars"><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+          <div class="project-info"><div class="project-number">PROJECT 01 · IN DEVELOPMENT</div><h3>Smart Lecture Monitoring</h3><p>A web platform concept exploring visual attention indicators during live lectures, using computer vision technologies.</p><div class="project-tags"><span>Python</span><span>Flask</span><span>OpenCV</span><span>MediaPipe</span></div></div>
+        </article>
+        <article class="project-card project-card-reverse reveal">
+          <div class="project-visual automation-visual"><div class="node n1">TRIGGER</div><div class="node n2">AI AGENT</div><div class="node n3">ACTION</div><div class="node-line l1"></div><div class="node-line l2"></div><div class="node-spark">✳</div></div>
+          <div class="project-info"><div class="project-number">EXPERIMENTS · AUTOMATION</div><h3>AI Workflow Experiments</h3><p>Practical experiments connecting APIs and AI services with n8n to automate repetitive tasks.</p><div class="project-tags"><span>n8n</span><span>APIs</span><span>OpenRouter</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="assistant-section" id="assistant">
+      <div class="section-wrap assistant-wrap">
+        <div class="assistant-copy reveal">
+          <div class="section-kicker">04 / YOUR CONVERSATION STARTS HERE</div>
+          <h2>Curious about me?<br><span class="gradient-text">Just ask.</span></h2>
+          <p>Meet my personal AI assistant. It is designed to answer questions about my background, skills, learning journey, and projects using information I provide.</p>
+          <div class="assistant-points"><span><i>✳</i> Personal knowledge</span><span><i>✳</i> Natural conversation</span><span><i>✳</i> Always learning</span></div>
+        </div>
+        <div class="chat-shell reveal">
+          <div class="chat-header"><div class="bot-avatar">✳</div><div class="chat-title"><b>Mahgoub's AI</b><span><i></i> Personal assistant</span></div><div class="chat-menu">•••</div></div>
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-date">TODAY</div>
+            <div class="message-row bot-row"><div class="message-avatar">✳</div><div class="message-bubble">Hey there! 👋 I'm Mahgoub's personal AI. Ask me about his skills, projects, studies, or what he's currently exploring.</div></div>
+          </div>
+          <div class="suggestions"><button data-prompt="What is Mahgoub studying?">What is he studying?</button><button data-prompt="Tell me about his projects.">His projects</button><button data-prompt="What skills is he learning?">His skills</button></div>
+          <form class="chat-input-area" id="chatForm"><input id="chatInput" type="text" placeholder="Ask me anything about Mahgoub..." autocomplete="off" aria-label="Your message"><button type="submit" aria-label="Send message">↗</button></form>
+          <div class="chat-footnote">AI CAN MAKE MISTAKES · CONNECTED KNOWLEDGE WILL BE CONFIGURED NEXT</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contact">
+      <div class="section-kicker reveal">05 / SAY HELLO</div>
+      <div class="contact-row reveal"><h2>Let's make<br><span class="gradient-text">something useful.</span></h2><a class="button button-primary" href="mailto:hello@example.com">Get in touch <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M.</span><span>MAHGOUB<span class="brand-dot">.</span></span></a><span>DESIGNED TO KEEP EVOLVING.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
